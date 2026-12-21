@@ -1,0 +1,119 @@
+# ============================================================
+# Private Docs & Design Files (keep local only, never push)
+# ============================================================
+PRD.md
+billing-app-design-system.md
+tech-stack.md
+/docs/
+/notes/
+*.private.md
+*.fig
+*.sketch
+*.xd
+*.psd
+*.ai
+
+# ============================================================
+# Local Config, Secrets & Signing Credentials
+# ============================================================
+local.properties
+keystore.properties
+signing.properties
+secrets.properties
+secrets.xml
+google-services.json
+firebase-*.json
+.env
+.env.*
+*.jks
+*.keystore
+*.p12
+*.pfx
+*.pem
+*.key
+*.crt
+*.der
+*.csr
+
+# ============================================================
+# Customer Data, Databases & Backups (NEVER commit real data)
+# ============================================================
+*.db
+*.db-wal
+*.db-shm
+*.db-journal
+*.sqlite
+*.sqlite3
+*.backup
+/backups/
+/exports/
+
+# ============================================================
+# Generated Bills / PDFs
+# ============================================================
+*.pdf
+/bills/
+
+# ============================================================
+# Build Outputs & Binaries
+# ============================================================
+build/
+/build
+/app/build
+app/release/
+app/debug/
+*.apk
+*.aab
+*.ap_
+*.dex
+*.class
+*.hprof
+*.log
+output-metadata.json
+
+# ============================================================
+# Gradle, Kotlin & Native Build Caches
+# ============================================================
+.gradle/
+.kotlin/
+.externalNativeBuild/
+.cxx/
+captures/
+
+# Keep Gradle wrapper executable and jar tracked:
+!gradle/wrapper/gradle-wrapper.jar
+
+# ============================================================
+# Android Studio / IntelliJ / VS Code IDE Files
+# ============================================================
+.idea/
+.vscode/
+*.iml
+*.ipr
+*.iws
+.navigation/
+misc.xml
+
+# ============================================================
+# Test, Lint & Coverage Reports
+# ============================================================
+coverage/
+*.ec
+*.exec
+lint-results*.html
+lint-results*.xml
+
+# ============================================================
+# OS & Temporary Files
+# ============================================================
+.DS_Store
+.DS_Store?
+._*
+Thumbs.db
+ehthumbs.db
+desktop.ini
+*.swp
+*.swo
+*~
+*.tmp
+*.bak
