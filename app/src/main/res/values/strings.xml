@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Billing App</string>
+    <string name="home_empty_subtitle">Day 1 setup complete</string>
+</resources>
+
